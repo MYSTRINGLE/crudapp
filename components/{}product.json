@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": " thabo mkhize",
+    "price": 250,
+    "category": "arts"
+  },
+  {
+    "id": 2,
+    "name": "lindiwe ndlovu",
+    "price": 300,
+    "category": "science"
+
+  }
+  
+]
